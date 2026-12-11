@@ -10,6 +10,7 @@ DOMAIN-SUFFIX,prod-ffs.io
 DOMAIN-SUFFIX,nonprod-ffs.io
 DOMAIN,o23827.ingest.sentry.io
 DOMAIN-SUFFIX,getmondo.co.uk
+DOMAIN,a0e88012cb437ad49.awsglobalaccelerator.com
 
 # Lloyds Bank
 DOMAIN-SUFFIX,lloydsbank.co.uk
@@ -54,6 +55,8 @@ DOMAIN,yrkm8m.skadsdkless.appsflyersdk.com
 DOMAIN,yrkm8m-inapps.appsflyersdk.com
 DOMAIN,o1098464.ingest.sentry.io
 DOMAIN,o4507345375789056.ingest.de.sentry.io
+DOMAIN-SUFFIX,trading212.com.cdn.cloudflare.net
+DOMAIN,stats.azmsoft.com.cdn.cloudflare.net
 
 # TrueLayer
 DOMAIN-SUFFIX,truelayer.com
@@ -63,6 +66,7 @@ DOMAIN-SUFFIX,zopa.com
 DOMAIN-SUFFIX,zopa.co.uk
 DOMAIN,mcy3by64m9q8cbw9sx8d81xstm6m.device.marketingcloudapis.com
 DOMAIN,o205295.ingest.sentry.io
+DOMAIN-SUFFIX,zopabank.map.fastly.net
 
 # Zopa fraud / risk
 DOMAIN,h-zopa.online-metrix.net
@@ -74,6 +78,13 @@ DOMAIN-SUFFIX,chase
 DOMAIN-SUFFIX,nutmeg.com
 DOMAIN-SUFFIX,jpmorgan.com
 DOMAIN,chaseuk.statuspage.io
+DOMAIN-SUFFIX,chase.co.uk.edgekey.net
+DOMAIN-SUFFIX,chase.de.edgekey.net
+DOMAIN-SUFFIX,nutmeg.com.edgekey.net
+DOMAIN-SUFFIX,prod.consumerbank-jpmorgan.banfico.io
+DOMAIN-SUFFIX,chase-uk.customlinks.appsflyer.com
+DOMAIN-SUFFIX,chaseinternational.vanity7.eu.qualtrics.com
+DOMAIN-SUFFIX,gts-env.eba-t6ampnff.us-east-1.elasticbeanstalk.com
 
 # Chase UK fraud / risk
 DOMAIN,h-chase.online-metrix.net
