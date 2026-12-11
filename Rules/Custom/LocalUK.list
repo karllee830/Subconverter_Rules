@@ -67,5 +67,18 @@ DOMAIN,o205295.ingest.sentry.io
 # Zopa fraud / risk
 DOMAIN,h-zopa.online-metrix.net
 
+# Chase UK
+DOMAIN-SUFFIX,chase.co.uk
+DOMAIN-SUFFIX,chase.de
+DOMAIN-SUFFIX,chase
+DOMAIN-SUFFIX,nutmeg.com
+DOMAIN-SUFFIX,jpmorgan.com
+DOMAIN,chaseuk.statuspage.io
+
+# Chase UK fraud / risk
+DOMAIN,h-chase.online-metrix.net
+DOMAIN-SUFFIX,suk.v2.we-stats.com
+DOMAIN-SUFFIX,zimperium.com
+
 # EE WiFiCalling
 DOMAIN,epdg.epc.mnc033.mcc234.pub.3gppnetwork.org
