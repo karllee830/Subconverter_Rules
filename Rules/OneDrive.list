@@ -1,0 +1,5 @@
+# OneDrive domains blocked in mainland China
+# Other OneDrive domains are handled by the Microsoft rules
+
+DOMAIN-SUFFIX,onedrive.live.com
+DOMAIN-SUFFIX,livefilestore.com

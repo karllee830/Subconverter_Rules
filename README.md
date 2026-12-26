@@ -16,7 +16,7 @@ The Multi file is the configuration file used by my router.
 
 2, Netflix and other groupings that require specific servers directly select any server at will.
 
-3, Split Onedrive's client traffic and web traffic into two groupings.
+3, Route only the OneDrive domains blocked in mainland China through a separate grouping; the rest follow the Microsoft grouping.
 
 4, Optimize the logic of Steam and other rules.
 
